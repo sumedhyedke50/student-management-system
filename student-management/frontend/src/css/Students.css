@@ -1,0 +1,369 @@
+/* Main Layout */
+
+.student-content {
+     padding: 25px 30px;
+     background: #f4f6fb;
+     min-height: calc(100vh - 80px);
+}
+
+/* Page Heading */
+
+.student-page-heading {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 20px;
+}
+
+.student-page-heading h3 {
+     color: #172554;
+     font-size: 20px;
+     font-weight: bold;
+}
+
+.student-page-heading p {
+     color: #64748b;
+     font-size: 13px;
+     margin-top: 5px;
+}
+
+/* Add Student Button */
+
+.add-student-btn {
+     background: #2563eb;
+     color: white;
+     padding: 11px 18px;
+     border: none;
+     border-radius: 7px;
+     font-size: 13px;
+     cursor: pointer;
+}
+
+.add-student-btn:hover {
+     background: #1d4ed8;
+}
+
+/* Statistics Boxes */
+
+.student-stats {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 18px;
+     margin-bottom: 20px;
+}
+
+.student-stat-box {
+     background: white;
+     padding: 16px 20px;
+     border: 1px solid #e5e7eb;
+     border-radius: 10px;
+}
+
+.student-stat-box p {
+     color: #64748b;
+     font-size: 13px;
+     margin-bottom: 7px;
+}
+
+.student-stat-box h2 {
+     color: #172554;
+     font-size: 24px;
+}
+
+/* Search Section */
+
+.student-search-section {
+     background: white;
+     padding: 15px;
+     border-radius: 10px;
+     border: 1px solid #e5e7eb;
+     margin-bottom: 20px;
+}
+
+.student-search-section form {
+     display: flex;
+     gap: 10px;
+}
+
+.student-search-section input {
+     flex: 1;
+     min-width: 0;
+     padding: 10px 13px;
+     border: 1px solid #cbd5e1;
+     border-radius: 6px;
+     outline: none;
+     font-size: 13px;
+}
+
+.student-search-section input:focus {
+     border-color: #2563eb;
+}
+
+.student-search-section button {
+     padding: 10px 20px;
+     background: #2563eb;
+     color: white;
+     border: none;
+     border-radius: 6px;
+     cursor: pointer;
+}
+
+.student-search-section .clear-search-btn {
+     background: #e2e8f0;
+     color: #334155;
+}
+
+/* Student Table Card */
+
+.student-table-card {
+     background: white;
+     padding: 20px;
+     border: 1px solid #e5e7eb;
+     border-radius: 10px;
+}
+
+.student-table-heading {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin-bottom: 18px;
+}
+
+.student-table-heading h3 {
+     color: #172554;
+     font-size: 17px;
+}
+
+.student-table-heading span {
+     color: #64748b;
+     font-size: 12px;
+}
+
+/* Table */
+
+.student-table-wrapper {
+     width: 100%;
+     overflow-x: auto;
+}
+
+.student-table-wrapper table {
+     width: 100%;
+     border-collapse: collapse;
+     font-size: 13px;
+}
+
+.student-table-wrapper th {
+     background: #f8fafc;
+     color: #64748b;
+     padding: 14px 12px;
+     text-align: left;
+     white-space: nowrap;
+}
+
+.student-table-wrapper td {
+     padding: 14px 12px;
+     border-bottom: 1px solid #e5e7eb;
+     color: #334155;
+}
+
+.student-table-wrapper tbody tr:hover {
+     background: #f8fafc;
+}
+
+/* Status */
+
+.active-status,
+.inactive-status {
+     padding: 5px 11px;
+     border-radius: 15px;
+     font-size: 11px;
+     font-weight: 600;
+}
+
+.active-status {
+     background: #dcfce7;
+     color: #15803d;
+}
+
+.inactive-status {
+     background: #fee2e2;
+     color: #dc2626;
+}
+
+/* Action Buttons */
+
+.student-actions {
+     display: flex;
+     gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+     border: none;
+     padding: 7px 13px;
+     border-radius: 5px;
+     font-size: 12px;
+     cursor: pointer;
+}
+
+.edit-btn {
+     background: #dbeafe;
+     color: #1d4ed8;
+}
+
+.delete-btn {
+     background: #fee2e2;
+     color: #dc2626;
+}
+
+.edit-btn:hover {
+     background: #bfdbfe;
+}
+
+.delete-btn:hover {
+     background: #fecaca;
+}
+
+.no-record {
+     text-align: center;
+     padding: 30px !important;
+     color: #64748b !important;
+}
+
+/* Add / Edit Modal */
+
+.student-modal-overlay {
+     position: fixed;
+     inset: 0;
+     background: rgba(15, 23, 42, 0.55);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 15px;
+     z-index: 1000;
+}
+
+.student-modal {
+     width: 100%;
+     max-width: 480px;
+     max-height: 90vh;
+     overflow-y: auto;
+     background: white;
+     border-radius: 12px;
+     padding: 23px;
+     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 20px;
+}
+
+.modal-header h3 {
+     color: #172554;
+     font-size: 19px;
+}
+
+.close-btn {
+     border: none;
+     background: none;
+     color: #64748b;
+     font-size: 27px;
+     cursor: pointer;
+}
+
+/* Modal Form */
+
+.modal-form-group {
+     display: flex;
+     flex-direction: column;
+     gap: 7px;
+     margin-bottom: 14px;
+}
+
+.modal-form-group label {
+     font-size: 13px;
+     color: #334155;
+     font-weight: 600;
+}
+
+.modal-form-group input,
+.modal-form-group select {
+     padding: 10px;
+     border: 1px solid #cbd5e1;
+     border-radius: 6px;
+     outline: none;
+     font-size: 13px;
+}
+
+.modal-form-group input:focus,
+.modal-form-group select:focus {
+     border-color: #2563eb;
+}
+
+/* Modal Buttons */
+
+.modal-buttons {
+     display: flex;
+     justify-content: flex-end;
+     gap: 10px;
+     margin-top: 20px;
+}
+
+.cancel-btn,
+.save-student-btn {
+     border: none;
+     padding: 10px 16px;
+     border-radius: 6px;
+     cursor: pointer;
+     font-size: 13px;
+}
+
+.cancel-btn {
+     background: #e2e8f0;
+     color: #334155;
+}
+
+.save-student-btn {
+     background: #2563eb;
+     color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+     .student-stats {
+          grid-template-columns: repeat(2, 1fr);
+     }
+}
+
+@media (max-width: 600px) {
+     .student-content {
+          padding: 15px 10px;
+     }
+
+     .student-page-heading {
+          align-items: flex-start;
+          gap: 12px;
+          flex-direction: column;
+     }
+
+     .student-stats {
+          grid-template-columns: 1fr;
+          gap: 10px;
+     }
+
+     .student-search-section form {
+          flex-wrap: wrap;
+     }
+
+     .student-search-section input {
+          flex-basis: 100%;
+     }
+
+     .student-table-card {
+          padding: 12px;
+     }
+}
